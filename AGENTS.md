@@ -1,7 +1,31 @@
 # AGENTS.md
 
-- Publish only allowlisted and reviewed material from the private project source of truth.
-- Remove internal domains, accounts, personal data, costs, anti-abuse details, vulnerabilities, and operational secrets.
-- Keep user-facing claims aligned with tested compatibility and released behavior.
-- Do not publish future-stage plans as committed delivery dates.
-- Check links, privacy wording, security implications, and third-party licenses before merge.
+## 开始前
+
+- 先读取 `../novagrid-project/AGENTS.md`、公开导出白名单、当前任务卡和对应私有来源版本；
+- 一张已批准任务卡对应一个短分支和一个 Pull Request；
+- 开始修改前检查当前分支、`git status`、发布版本和公开风险。
+
+## 语言与提交
+
+- 自有示例代码和构建脚本中新建或修改的注释必须使用简体中文；
+- 第三方、生成文件和标准许可证文本除外；
+- 代码标识符、命令、API字段和错误码保持英文；
+- Commit 使用 `<type>(<scope>): <简体中文摘要>`，正文也使用简体中文；
+- 分支名称保持 ASCII，并包含任务编号。
+
+## 文档端约束
+
+- 只发布私有 `novagrid-project` 白名单允许且已审查的内容；
+- 删除内部域名、账号、个人数据、成本、反作弊、漏洞和运维机密；
+- 用户可见声明必须与已发布且真实测试的行为一致；
+- 不把未来阶段设想写成承诺功能或交付日期；
+- 合并前检查链接、隐私、安全、兼容性和第三方许可证；
+- 当前没有确定文档许可证，未经批准不得自行加入许可证。
+
+## 完成门禁
+
+- 链接、示例、构建、敏感信息和公开白名单检查通过；
+- 不允许无任务编号的 TODO、FIXME、HACK 和过期声明；
+- 当前任务引入的失败以及 P0/P1 技术债不得进入 `main`；
+- 完成后填写项目主档中的任务交接和技术债记录。
